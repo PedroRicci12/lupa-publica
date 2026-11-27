@@ -1,0 +1,22 @@
+# Segredos: nunca versionar (o modelo fica em .env.example)
+.env
+
+# Ambiente Python criado pelo uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Dados baixados (devem ficar fora do repo; esta linha é uma rede de segurança)
+data/
+*.csv
+*.zip
+# Exceção: CSVs pequenos e fictícios usados pelos testes
+!tests/fixtures/**/*.csv
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
